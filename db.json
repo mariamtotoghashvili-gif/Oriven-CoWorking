@@ -1,0 +1,143 @@
+{
+  "spaces": [
+    {
+      "id": "1",
+      "name": "The Aurelia Executive Suite",
+      "category": "Private Office",
+      "floor": "4th Floor • Garden Wing",
+      "capacity": 6,
+      "pricePerDay": 145,
+      "rating": 4.95,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sound-insulated glass suite framed by living vertical ferns, brass task lighting, and panoramic courtyard views.",
+      "amenities": ["1 Gbps Fiber", "Acoustic Glass", "Private Espresso Bar", "4K Presentation Screen", "24/7 Biometric Access"]
+    },
+    {
+      "id": "2",
+      "name": "Verdant Atrium Hot Desk",
+      "category": "Hot Desk",
+      "floor": "1st Floor • Conservatory",
+      "capacity": 1,
+      "pricePerDay": 35,
+      "rating": 4.88,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
+      "description": "Sun-drenched oak worktables nestled under a glass skylight with abundant indoor botanicals and specialty matcha bar access.",
+      "amenities": ["1 Gbps Fiber", "Ergonomic Herman Miller", "Specialty Coffee & Tea", "Phone Booth Access"]
+    },
+    {
+      "id": "3",
+      "name": "Sovereign Gold Boardroom",
+      "category": "Meeting Room",
+      "floor": "3rd Floor • East Pavilion",
+      "capacity": 12,
+      "pricePerDay": 210,
+      "rating": 4.98,
+      "featured": true,
+      "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
+      "description": "Designed for high-stakes investor pitches and workshops, featuring a custom walnut-and-brass conference table and dual displays.",
+      "amenities": ["Dual 75\" Displays", "Conferencing Camera", "Catering Service", "Smart Glass Privacy", "Whiteboard Wall"]
+    },
+    {
+      "id": "4",
+      "name": "Botanical Focus Desk",
+      "category": "Dedicated Desk",
+      "floor": "2nd Floor • Quiet Zone",
+      "capacity": 1,
+      "pricePerDay": 55,
+      "rating": 4.91,
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1505409859467-3a796fd5798e?auto=format&fit=crop&w=1200&q=80",
+      "description": "Your permanent reserved workstation with lockable brass-trimmed cabinetry, dual-monitor arm, and library-grade acoustic calm.",
+      "amenities": ["Lockable Storage", "27\" 4K Monitor", "1 Gbps Fiber", "Mail & Package Handling"]
+    },
+    {
+      "id": "5",
+      "name": "Emerald Terrace Studio",
+      "category": "Private Office",
+      "floor": "5th Floor • Penthouse",
+      "capacity": 4,
+      "pricePerDay": 115,
+      "rating": 4.94,
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80",
+      "description": "Intimate private studio opening directly onto our landscaped rooftop terrace, ideal for boutique creative and product teams.",
+      "amenities": ["Private Balcony Access", "1 Gbps Fiber", "Lounge Sofa", "Unlimited Espresso"]
+    },
+    {
+      "id": "6",
+      "name": "Oriven Salon Lounge Desk",
+      "category": "Hot Desk",
+      "floor": "1st Floor • Library Lounge",
+      "capacity": 1,
+      "pricePerDay": 40,
+      "rating": 4.86,
+      "featured": false,
+      "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
+      "description": "Velvet-accented reading alcoves and warm brass lamps crafted for deep strategic work and effortless networking.",
+      "amenities": ["1 Gbps Fiber", "Acoustic Booths", "Artisanal Refreshments", "Printing Credits"]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-101",
+      "spaceId": "1",
+      "spaceName": "The Aurelia Executive Suite",
+      "fullName": "Mariam T.",
+      "email": "mariam@oriven.co",
+      "date": "2026-12-18",
+      "days": 2,
+      "guests": 4,
+      "totalPrice": 290,
+      "notes": "Morning espresso setup requested.",
+      "status": "Confirmed"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "m-1",
+      "name": "Day Nomad",
+      "price": 190,
+      "period": "month",
+      "tagline": "Flexible access for independent creators",
+      "highlighted": false,
+      "features": [
+        "8 Hot Desk passes per month",
+        "High-speed 1 Gbps fiber Wi-Fi",
+        "Specialty coffee & organic tea bar",
+        "2 hours of Meeting Room credits"
+      ]
+    },
+    {
+      "id": "m-2",
+      "name": "Resident Emerald",
+      "price": 420,
+      "period": "month",
+      "tagline": "Your permanent home in our quiet sanctuary",
+      "highlighted": true,
+      "features": [
+        "24/7 Dedicated Desk with lockable storage",
+        "4K external monitor included",
+        "10 hours of Meeting Room credits",
+        "Business address & mail handling",
+        "Invitations to weekly founder dinners"
+      ]
+    },
+    {
+      "id": "m-3",
+      "name": "Oriven Sovereign",
+      "price": 1250,
+      "period": "month",
+      "tagline": "Turnkey private suite for growing teams",
+      "highlighted": false,
+      "features": [
+        "Private furnished suite (up to 6 members)",
+        "Unlimited Boardroom & Phone Booth access",
+        "Dedicated concierge & guest reception",
+        "Complimentary wellness & sauna access"
+      ]
+    }
+  ],
+  "tourRequests": []
+}
