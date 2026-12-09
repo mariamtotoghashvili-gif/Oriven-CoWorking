@@ -18,7 +18,7 @@ export function HeroSection() {
 
           <h1 className="mt-6 font-display text-5xl font-bold leading-[1.1] tracking-tight text-white sm:text-6xl">
             Where Deep Focus Meets{" "}
-            <span className="italic text-gold">Botanical Luxury.</span>
+            <span className="italic text-gold"> Luxury.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">

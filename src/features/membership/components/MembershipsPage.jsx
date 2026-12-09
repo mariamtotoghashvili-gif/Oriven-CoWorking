@@ -92,7 +92,7 @@ export function MembershipsPage() {
           Tailored for Every Rhythm of Work
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-emerald-muted sm:text-base">
-          Choose flexible monthly passes, a permanent botanical desk, or a turnkey private suite
+          Choose flexible monthly passes, a permanent  desk, or a turnkey private suite
           for your entire team.
         </p>
       </div>
@@ -210,7 +210,7 @@ export function MembershipsPage() {
               Experience Oriven in Person
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-white/75">
-              Schedule a guided walkthrough of our botanical conservatories, sample specialty
+              Schedule a guided walkthrough of our  conservatories, sample specialty
               espresso at the lounge bar, and test a complimentary day pass.
             </p>
           </div>

@@ -14,7 +14,7 @@ export function Footer() {
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
             Architectural biophilic workspaces crafted for founders, studios, and deep thinkers.
-            Where botanical calm meets golden-standard hospitality.
+            Where  calm meets golden-standard hospitality.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-white/75">
             <li className="flex items-center gap-2.5">
               <MapPin className="h-4 w-4 text-gold" />
-              <span>24 Botanical Avenue, Vake District</span>
+              <span> Saburtalo District</span>
             </li>
             <li className="flex items-center gap-2.5">
               <Clock className="h-4 w-4 text-gold" />

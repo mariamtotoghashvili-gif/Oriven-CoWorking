@@ -6,7 +6,7 @@ A modern, responsive web application for exploring, filtering, and reserving cur
 
 ## Visual Identity & Design Concept
 
-- **Theme:** Biophilic Luxury — blending calm botanical architecture with warm metallic accents.
+- **Theme:** Biophilic Luxury — blending calm architecture with warm metallic accents.
 - **Color Palette:**
   - Deep Emerald (`#0F2E24`) & Rich Emerald (`#174234`) for primary surfaces and navigation
   - Champagne Gold (`#C8A24D`) & Soft Gold (`#F7F1E1`) for CTAs, badges, and active highlights
