@@ -5,6 +5,7 @@ import { HeroSection } from "../features/spaces/components/HeroSection";
 import { SpacesPage } from "../features/spaces/components/SpacesPage";
 import { SpaceDetailsPage } from "../features/spaces/components/SpaceDetailsPage";
 import { SpaceCard } from "../features/spaces/components/SpaceCard";
+import { BookingsPage } from "../features/bookings/components/BookingsPage";
 import { useOrivenStore } from "./useOrivenStore";
 
 function HomePage() {
@@ -63,15 +64,7 @@ export function AppRouter() {
           <Route path="/" element={<HomePage />} />
           <Route path="/spaces" element={<SpacesPage />} />
           <Route path="/spaces/:id" element={<SpaceDetailsPage />} />
-          <Route
-            path="/bookings"
-            element={
-              <PlaceholderSection
-                title="My Reservations"
-                subtitle="Your active bookings list coming in Step 6."
-              />
-            }
-          />
+          <Route path="/bookings" element={<BookingsPage />} />
           <Route
             path="/memberships"
             element={

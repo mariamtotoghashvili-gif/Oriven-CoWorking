@@ -11,7 +11,13 @@
       "featured": true,
       "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
       "description": "Sound-insulated glass suite framed by living vertical ferns, brass task lighting, and panoramic courtyard views.",
-      "amenities": ["1 Gbps Fiber", "Acoustic Glass", "Private Espresso Bar", "4K Presentation Screen", "24/7 Biometric Access"]
+      "amenities": [
+        "1 Gbps Fiber",
+        "Acoustic Glass",
+        "Private Espresso Bar",
+        "4K Presentation Screen",
+        "24/7 Biometric Access"
+      ]
     },
     {
       "id": "2",
@@ -24,7 +30,12 @@
       "featured": true,
       "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80",
       "description": "Sun-drenched oak worktables nestled under a glass skylight with abundant indoor botanicals and specialty matcha bar access.",
-      "amenities": ["1 Gbps Fiber", "Ergonomic Herman Miller", "Specialty Coffee & Tea", "Phone Booth Access"]
+      "amenities": [
+        "1 Gbps Fiber",
+        "Ergonomic Herman Miller",
+        "Specialty Coffee & Tea",
+        "Phone Booth Access"
+      ]
     },
     {
       "id": "3",
@@ -37,7 +48,13 @@
       "featured": true,
       "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80",
       "description": "Designed for high-stakes investor pitches and workshops, featuring a custom walnut-and-brass conference table and dual displays.",
-      "amenities": ["Dual 75\" Displays", "Conferencing Camera", "Catering Service", "Smart Glass Privacy", "Whiteboard Wall"]
+      "amenities": [
+        "Dual 75\" Displays",
+        "Conferencing Camera",
+        "Catering Service",
+        "Smart Glass Privacy",
+        "Whiteboard Wall"
+      ]
     },
     {
       "id": "4",
@@ -50,7 +67,12 @@
       "featured": false,
       "image": "https://images.unsplash.com/photo-1505409859467-3a796fd5798e?auto=format&fit=crop&w=1200&q=80",
       "description": "Your permanent reserved workstation with lockable brass-trimmed cabinetry, dual-monitor arm, and library-grade acoustic calm.",
-      "amenities": ["Lockable Storage", "27\" 4K Monitor", "1 Gbps Fiber", "Mail & Package Handling"]
+      "amenities": [
+        "Lockable Storage",
+        "27\" 4K Monitor",
+        "1 Gbps Fiber",
+        "Mail & Package Handling"
+      ]
     },
     {
       "id": "5",
@@ -63,7 +85,12 @@
       "featured": false,
       "image": "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80",
       "description": "Intimate private studio opening directly onto our landscaped rooftop terrace, ideal for boutique creative and product teams.",
-      "amenities": ["Private Balcony Access", "1 Gbps Fiber", "Lounge Sofa", "Unlimited Espresso"]
+      "amenities": [
+        "Private Balcony Access",
+        "1 Gbps Fiber",
+        "Lounge Sofa",
+        "Unlimited Espresso"
+      ]
     },
     {
       "id": "6",
@@ -76,7 +103,12 @@
       "featured": false,
       "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
       "description": "Velvet-accented reading alcoves and warm brass lamps crafted for deep strategic work and effortless networking.",
-      "amenities": ["1 Gbps Fiber", "Acoustic Booths", "Artisanal Refreshments", "Printing Credits"]
+      "amenities": [
+        "1 Gbps Fiber",
+        "Acoustic Booths",
+        "Artisanal Refreshments",
+        "Printing Credits"
+      ]
     }
   ],
   "bookings": [
@@ -139,5 +171,6 @@
       ]
     }
   ],
-  "tourRequests": []
+  "tourRequests": [],
+  "$schema": "./node_modules/json-server/schema.json"
 }

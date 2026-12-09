@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, CheckCircle2, MapPin, Shield, Star, Users } from "lucide-react";
 import { useOrivenStore } from "../../../app/useOrivenStore";
+import { BookingForm } from "../../bookings/components/BookingForm";
 
 export function SpaceDetailsPage() {
   const { id } = useParams();
@@ -125,20 +126,9 @@ export function SpaceDetailsPage() {
           </div>
         </div>
 
-        {/* Right: Booking Form Panel (Hooked up in Step 6) */}
+        {/* Right: Validated Booking Form */}
         <div className="lg:col-span-5">
-          <div className="sticky top-28 rounded-2xl border border-gold/40 bg-emerald-deep p-7 text-white shadow-luxury">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              Instant Reservation
-            </span>
-            <h2 className="mt-2 font-display text-3xl font-bold text-white">
-              ${space.pricePerDay}{" "}
-              <span className="font-sans text-sm font-normal text-white/70">/ day</span>
-            </h2>
-            <p className="mt-2 text-xs leading-relaxed text-white/75">
-              Reservation form with Yup validation is being added in Step 6.
-            </p>
-          </div>
+          <BookingForm space={space} />
         </div>
       </div>
     </section>
