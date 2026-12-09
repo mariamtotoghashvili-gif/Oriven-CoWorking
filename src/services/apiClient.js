@@ -1,19 +1,66 @@
+import initialDb from "../../db.json";
+
 const BASE_URL = "http://localhost:3001";
+const STORAGE_KEY = "oriven_coworking_db";
 
-async function request(endpoint, options = {}) {
-  const response = await fetch(`${BASE_URL}${endpoint}`, {
-    headers: {
-      "Content-Type": "application/json",
-      ...options.headers,
-    },
-    ...options,
-  });
+function getLocalDb() {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) return JSON.parse(saved);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(initialDb));
+  return JSON.parse(JSON.stringify(initialDb));
+}
 
-  if (!response.ok) {
-    throw new Error(`API Error (${response.status}): ${response.statusText}`);
+function saveLocalDb(db) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(db));
+}
+
+function localRequest(endpoint, options = {}) {
+  const method = options.method || "GET";
+  const [collection, id] = endpoint.split("/").filter(Boolean);
+  const db = getLocalDb();
+
+  if (method === "GET") {
+    if (id) {
+      return (db[collection] || []).find((item) => String(item.id) === String(id));
+    }
+    return db[collection] || [];
   }
 
-  return response.json();
+  if (method === "POST") {
+    const payload = JSON.parse(options.body || "{}");
+    const newItem = {
+      id: String(Date.now()),
+      ...payload,
+    };
+    db[collection] = [...(db[collection] || []), newItem];
+    saveLocalDb(db);
+    return newItem;
+  }
+
+  if (method === "DELETE") {
+    db[collection] = (db[collection] || []).filter((item) => String(item.id) !== String(id));
+    saveLocalDb(db);
+    return {};
+  }
+}
+
+async function request(endpoint, options = {}) {
+  if (import.meta.env.DEV) {
+    try {
+      const response = await fetch(`${BASE_URL}${endpoint}`, {
+        headers: {
+          "Content-Type": "application/json",
+          ...options.headers,
+        },
+        ...options,
+      });
+      if (response.ok) return response.json();
+    } catch {
+      // თუ json-server გამორთულია, ავტომატურად გადავა ლოკალურ ბაზაზე
+    }
+  }
+
+  return localRequest(endpoint, options);
 }
 
 export const apiClient = {
